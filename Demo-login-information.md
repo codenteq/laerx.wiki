@@ -1,4 +1,4 @@
-# ### Welcome to the laerx wiki!
+### Welcome to the laerx wiki!
 
 Demo login for student!
 
